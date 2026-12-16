@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-224715-EAE6-HyperbolicityIsDenseForComplexQuadraticPolynomials",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "1af34f0a034116465d98b530d49991d3e92fcccb89b114b0a66fbade9d920f49",
+      "source": {
+        "revision": "37e2bef1a9c5816fb77cddc6557c6dc3d249f953",
+        "path": "README.md",
+        "sha256": "b71ce22d306b96850e404eee5cd5d511a564ebd258913aeeaadc494d1edd738e",
+        "authors": [
+          "Curtis T. McMullen"
+        ],
+        "locator": "Section 4, Conjecture HD2 and Theorem 4.1, PDF page 7 of arXiv:math/9410221v1.",
+        "prior_credit": "McMullen states the complex quadratic conjecture in his 1994 survey. The first proposer and proposal year remain unverified. McMullen’s later work supplies the boundary approximation used to compare the formulations. Świątek’s density theorem concerns the real quadratic family.\n\nMcMullen 在 1994 年的综述中表述了复二次猜想。最初提出者及提出年份待考。McMullen 后续工作给出了联系两种表述所用的边界逼近结论。Świątek 的稠密性定理适用于实二次族。"
+      },
+      "reading": {
+        "en": {
+          "statement": "For $c\\in\\mathbb C$, let $f_c(z)=z^2+c$ and write $f_c^{\\circ n}$ for its $n$th iterate. Is the set of hyperbolic parameters dense in the whole complex parameter plane $\\mathbb C$?\n\nA parameter is hyperbolic if $\\lvert f_c^{\\circ n}(0)\\rvert\\to+\\infty$ as $n\\to\\infty$, or there are an integer $n\\ge 1$ and a point $z\\in\\mathbb C$ such that\n$$\nf_c^{\\circ n}(z)=z,\\qquad \\bigl|(f_c^{\\circ n})'(z)\\bigr|<1.\n$$\nThe derivative is complex and gives the multiplier of the chosen positive iterate. If that iterate is a multiple of the least period, its multiplier is the corresponding power of the least-period multiplier. Density means every open disk in the parameter plane contains a hyperbolic parameter.",
+          "title": "Density of Hyperbolicity Conjecture for Complex Quadratic Polynomials",
+          "value": "The formal statement specifies what every complex parameter neighborhood must contain. It includes both escape of the critical orbit and a finite periodic point whose return multiplier has modulus strictly below one."
+        },
+        "zh": {
+          "statement": "对 $c\\in\\mathbb C$，设 $f_c(z)=z^2+c$，以 $f_c^{\\circ n}$ 表示它的第 $n$ 次迭代。双曲参数在整个复参数平面 $\\mathbb C$ 中是否稠密？\n\n若当 $n\\to\\infty$ 时有 $\\lvert f_c^{\\circ n}(0)\\rvert\\to+\\infty$，或者存在整数 $n\\ge 1$ 和点 $z\\in\\mathbb C$ 使\n$$\nf_c^{\\circ n}(z)=z,\\qquad \\bigl|(f_c^{\\circ n})'(z)\\bigr|<1,\n$$\n则称该参数为双曲参数。这里的复导数是所选正次迭代的乘子。若迭代次数是最小周期的倍数，这个乘子就是最小周期乘子的相应次幂。稠密是指参数平面中的每个开圆盘都含有双曲参数。",
+          "title": "复二次多项式的双曲性稠密猜想",
+          "value": "形式化命题明确了每个复参数邻域必须包含什么。备选条件为临界轨道逃逸，或存在回返乘子的模严格小于一的有限周期点。"
+        }
+      }
+    }
+  }
 }
